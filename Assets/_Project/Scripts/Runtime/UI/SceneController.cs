@@ -43,6 +43,12 @@ public class SceneController : MonoBehaviour
         LoadScene("Illustrated Guide");
     }
 
+    // Any scene -> Title Screen
+    public void BackToTitleScreen()
+    {
+        LoadScene("Title Screen");
+    }
+
     private void LoadScene(string sceneName)
     {
         if (!Application.CanStreamedLevelBeLoaded(sceneName))
