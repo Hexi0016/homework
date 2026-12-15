@@ -5,9 +5,27 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/_Project/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/_Project/Scenes/Title Screen.unity
+    guid: 020f74f4f6a05a34fbafba2ff97cbf02
+  - enabled: 1
+    path: Assets/_Project/Scenes/AR Camera.unity
+    guid: 40639f336affad04a9a63308aa908297
+  - enabled: 1
+    path: Assets/_Project/Scenes/Illustrated Guide.unity
+    guid: 602eda5dca2a2d04a8f30d1ce975dc53
+  - enabled: 1
+    path: Assets/_Project/Scenes/Introduction1.unity
+    guid: 1dc56bd3428fbc942b309c49601af97f
+  - enabled: 1
+    path: Assets/_Project/Scenes/Introduction2.unity
+    guid: edcbbfd6233f60a4f9139198a8e784f5
+  - enabled: 1
+    path: Assets/_Project/Scenes/Introduction3.unity
+    guid: 824572bc9130b4b4296a647f64d05a14
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
