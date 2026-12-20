@@ -484,7 +484,7 @@ MonoBehaviour:
   m_text: "\uFF01\u6383\u63CF\u5716\u5361\u89E3\u9396\u9CE5\u9CE5\u5716\u9451\uFF01"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: bec9c88c37106a844ba6fe2325762322, type: 2}
-  m_sharedMaterial: {fileID: 7174315347956914096, guid: bec9c88c37106a844ba6fe2325762322, type: 2}
+  m_sharedMaterial: {fileID: -1248192693160866731, guid: bec9c88c37106a844ba6fe2325762322, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
