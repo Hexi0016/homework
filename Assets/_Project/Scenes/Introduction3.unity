@@ -1201,7 +1201,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u6C34\u96C9\u662F\u512A\u96C5\u6F2B\u6B65\u5728\u7B4F\u5B50\u6EAA\u6CBF\u5CB8\u6C34\u5858\u8207\u6D6E\u8449\u690D\u88AB\u4E0A\u7684\u300C\u51CC\u6CE2\u4ED9\u5B50\u300D\u3002\u56E0\u8EAB\u5F62\u4FEE\u9577\u3001\u7E41\u6B96\u671F\u5C3E\u7FBD\u98C4\u9038\uFF0C\u52A0\u4E0A\u53F0\u7063\u68F2\u5730\u7E2E\u6E1B\u800C\u986F\u5F97\u683C\u5916\u73CD\u8CB4\uFF0C\u662F\u6975\u5177\u6307\u6A19\u6027\u7684\u6FD5\u5730\u7559\u9CE5\u3002"
+  m_text: "\u6C34\u96C9\u662F\u512A\u96C5\u6F2B\u6B65\u5728\u7B4F\u5B50\u6EAA\u6CBF\u5CB8\u6C34\u5858\u8207\u6D6E\u8449\u690D\u88AB\u4E0A\u7684\u300C\u51CC\u6CE2\u4ED9\u5B50\u300D\u3002\u56E0\u8EAB\u5F62\u4FEE\u9577\u3001\u7E41\u6B96\u671F\u5C3E\u7FBD\u98C4\u9038\uFF0C\u52A0\u4E0A\u53F0\u7063\u68F2\u5730\u7E2E\u6E1B\u800C\u986F\u5F97\u683C\u5916\u73CD\u8CB4\uFF0C\u662F\u6975\u5177\u6307\u6A19\u6027\u7684\u6FD5\u5730\u7559\u9CE5\u3002\n(\u5716\u7247\u9EDE\u64CA\u80FD\u5207\u63DB\u7E41\u6B96\u6BDB\u8272\u5DEE\u7570"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: bec9c88c37106a844ba6fe2325762322, type: 2}
   m_sharedMaterial: {fileID: -1248192693160866731, guid: bec9c88c37106a844ba6fe2325762322, type: 2}
@@ -2992,6 +2992,7 @@ GameObject:
   - component: {fileID: 1201479899}
   - component: {fileID: 1201479898}
   - component: {fileID: 1201479900}
+  - component: {fileID: 1201479901}
   m_Layer: 5
   m_Name: Image
   m_TagString: Untagged
@@ -3100,6 +3101,21 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1201479901
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1201479896}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c8b4f6e2d1a49c3a5e7b9d0f1c2a638, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BirdImageToggle
+  targetImage: {fileID: 1201479898}
+  firstImage: {fileID: 21300000, guid: 11aedbd1efa8db641a4e0be1281b2430, type: 3}
+  secondImage: {fileID: 21300000, guid: 7e009c1da3c6534418fd56d3905d5e52, type: 3}
 --- !u!1 &1211135467
 GameObject:
   m_ObjectHideFlags: 0
